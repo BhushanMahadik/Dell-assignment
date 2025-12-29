@@ -82,6 +82,7 @@ public final class TextNormalizer {
         text = toLowerUnicode(text);
         text = removeStopWords(text);
 
+
         return text.trim();
     }
 
